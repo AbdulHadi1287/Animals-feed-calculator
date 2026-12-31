@@ -1,0 +1,32 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+feed_history.csv
+
+# Build Files
+build/
+dist/
+*.spec
+*.exe
+
+# VS Code Settings
+.vscode/
+
+# Virtual Environment
+venv/
+.venv/
+
+# Temporary Files
+*.log
+*.tmp
+assets_old
+
+# Windows Files
+Thumbs.db
+Desktop.ini
